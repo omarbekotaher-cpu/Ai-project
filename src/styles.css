@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap');
+
+:root {
+  font-family: 'Cairo', system-ui, sans-serif;
+  color: #e8edf5;
+  background: #0b1220;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; min-height: 100vh; background:
+  radial-gradient(circle at 85% 5%, rgba(35, 91, 130, .22), transparent 32%),
+  radial-gradient(circle at 10% 90%, rgba(24, 120, 103, .13), transparent 30%), #0b1220; }
+button, input, select { font: inherit; }
+button { cursor: pointer; }
+button:disabled { opacity: .6; cursor: not-allowed; }
+.topbar { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; padding: 14px 5vw;
+  border-bottom: 1px solid #263246; background: rgba(12, 20, 34, .9); }
+.brand { font-weight: 800; color: #fff; margin-left: auto; }
+.user-label { color: #9eacc0; font-size: 13px; }
+.nav-button, .secondary-button { border: 1px solid #34445c; color: #dce7f5; background: #172337;
+  border-radius: 10px; padding: 8px 14px; }
+.nav-button:hover, .secondary-button:hover { background: #22334d; }
+.logout { color: #ffb5b5; }
+.auth-page { min-height: 100vh; display: grid; place-items: center; padding: 24px; }
+.panel { background: rgba(17, 28, 45, .94); border: 1px solid #293a52; border-radius: 20px;
+  box-shadow: 0 24px 70px rgba(0,0,0,.25); }
+.auth-panel { width: min(100%, 460px); padding: 34px; }
+.content-panel { width: min(100%, 560px); padding: 30px; }
+.content-panel.wide { width: min(100%, 1180px); }
+.page-wrap { padding: 42px 5vw; }
+.eyebrow { color: #55d6b0; font-size: 11px; font-weight: 800; letter-spacing: 2px; }
+h1 { margin: 8px 0; color: #fff; font-size: clamp(25px, 4vw, 34px); }
+.muted { color: #9baac0; margin-top: 4px; }
+.form-grid { display: grid; gap: 16px; margin-top: 24px; }
+label { display: grid; gap: 7px; color: #cbd6e5; font-size: 14px; }
+input, select { width: 100%; border: 1px solid #354760; border-radius: 10px; padding: 12px 13px;
+  background: #0d1828; color: #f4f7fb; outline: none; }
+input:focus, select:focus { border-color: #48c9a6; box-shadow: 0 0 0 3px rgba(72,201,166,.12); }
+.primary-button { border: 0; border-radius: 10px; padding: 12px 16px; background: #36bd99;
+  color: #06231c; font-weight: 800; margin-top: 4px; }
+.primary-button:hover { background: #52d5b1; }
+.text-button { border: 0; background: transparent; color: #65dabc; margin-top: 18px; padding: 5px 0; }
+.alert { border-radius: 10px; padding: 10px 13px; font-size: 14px; }
+.error { color: #ffc2c2; background: rgba(180, 55, 55, .15); border: 1px solid rgba(230, 90, 90, .3); }
+.success { color: #9af0d5; background: rgba(40, 170, 130, .13); border: 1px solid rgba(40, 190, 145, .3); }
+.heading-row { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+.table-scroll { overflow-x: auto; margin-top: 22px; }
+table { width: 100%; border-collapse: collapse; min-width: 650px; text-align: right; }
+th, td { padding: 13px 12px; border-bottom: 1px solid #2b3a50; white-space: nowrap; }
+th { color: #8fa4bf; font-size: 12px; font-weight: 700; }
+td { color: #dce5f0; font-size: 13px; }
+.status { display: inline-block; border-radius: 30px; padding: 4px 10px; font-size: 12px; background: #25364c; }
+.status.pending { color: #ffd88c; background: rgba(205,148,50,.14); }
+.status.confirmed, .status.completed { color: #83e6c7; background: rgba(47,173,133,.14); }
+.status.cancelled { color: #ffaaaa; background: rgba(200,65,65,.14); }
+.actions { display: flex; gap: 6px; }
+.small-button { border: 1px solid #3a4d66; background: #1c2b40; color: #dce7f5; border-radius: 8px; padding: 6px 9px; font-size: 12px; }
+.small-button.confirm { color: #8ce8c9; }
+.small-button.cancel { color: #ffaaaa; }
+.empty-state { padding: 28px 10px; color: #a8b6c9; text-align: center; }
+@media (max-width: 640px) {
+  .topbar { padding: 12px 16px; gap: 8px; }
+  .brand { width: 100%; }
+  .user-label { width: 100%; }
+  .page-wrap { padding: 22px 14px; }
+  .auth-panel, .content-panel { padding: 22px; }
+  .heading-row { align-items: flex-start; }
+}
